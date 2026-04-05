@@ -1,0 +1,3 @@
+#ignore simulation results
+*.vvp
+*.vcd

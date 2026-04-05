@@ -1,0 +1,17 @@
+    list of all the opcodes
+0  code for out = a PASS
+1  code for out = a+b ADD
+2  code for out = a-b SUB
+3  code for a/b DIV
+4  code for a*b MUL
+5  code for a%b REM
+6  code for comparator whose output is 1 for equality 2 for a>b and 3 for a<b COM
+7  code for a>>(b) right shift by b RS_B
+8  code for a<<(b) left shift by b LS_B
+9  code for bitwise not NOT
+10 code for bitwise or OR
+11 code for bitwise and AND
+12 code for bitwise xor XOR
+13 code for bitwise xnor XNOR
+14 code for arithmetic right shift (keep msb and rightshift) ARS
+15 code for clear
